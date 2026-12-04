@@ -1,0 +1,1325 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica Sorriso Vivo | Dentista na Zona Sul de Porto Alegre</title>
+  <meta name="description" content="Avaliação odontológica gratuita, implantes, ortodontia e clareamento na Tristeza. Agende pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;600;700&display=swap">
+  <style>
+/* Base compartilhada. Todas as seções usam estas variáveis. Grade de 4px. */
+:root {
+  --cor-primaria: #2563eb;
+  --cor-primaria-texto: #ffffff;
+  --cor-fundo: #ffffff;
+  --cor-fundo-alt: #f3f4f6;
+  --cor-texto: #111827;
+  --cor-texto-suave: #4b5563;
+  --fonte-titulo: "Inter", system-ui, sans-serif;
+  --fonte-corpo: "Inter", system-ui, sans-serif;
+  --fs-sm: 14px; --fs-base: 16px; --fs-lg: 20px; --fs-xl: 28px; --fs-2xl: 40px; --fs-3xl: 56px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-6: 24px; --sp-8: 32px;
+  --sp-12: 48px; --sp-16: 64px; --sp-24: 96px;
+  --raio: 8px;
+  --sombra: 0 4px 12px rgba(0,0,0,.08);
+  --container: 1120px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: var(--fonte-corpo); font-size: var(--fs-base); line-height: 1.6; color: var(--cor-texto); background: var(--cor-fundo); }
+h1, h2, h3 { font-family: var(--fonte-titulo); line-height: 1.2; margin: 0 0 var(--sp-4); }
+h1 { font-size: var(--fs-3xl); } h2 { font-size: var(--fs-2xl); } h3 { font-size: var(--fs-xl); }
+p { margin: 0 0 var(--sp-4); color: var(--cor-texto-suave); }
+img { max-width: 100%; height: auto; display: block; }
+h4, h5, h6, figure, blockquote, ul, ol, dl, dd { margin: 0; }
+input, textarea, select, button { font: inherit; padding: var(--sp-2) var(--sp-3); }
+a { color: inherit; }
+.container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 var(--sp-6); }
+.section { padding: var(--sp-24) 0; }
+.section--alt { background: var(--cor-fundo-alt); }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-12); align-items: center; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-8); }
+.btn { display: inline-block; padding: var(--sp-3) var(--sp-6); background: var(--cor-primaria); color: var(--cor-primaria-texto); border-radius: var(--raio); text-decoration: none; font-weight: 600; }
+@media (max-width: 900px) {
+  .grid-2, .grid-3 { grid-template-columns: 1fr; gap: var(--sp-8); }
+  .section { padding: var(--sp-16) 0; }
+  h1 { font-size: var(--fs-2xl); } h2 { font-size: var(--fs-xl); }
+}
+
+/* Estilo "moderno": só sobrescreve variáveis de base.css */
+:root {
+  --cor-primaria: #4f46e5;
+  --cor-fundo-alt: #f5f5ff;
+  --fonte-titulo: "Poppins", system-ui, sans-serif;
+  --raio: 12px;
+}
+
+#cabecalho-02 { font-size: var(--fs-sm); color: var(--cor-texto-suave); background: var(--cor-texto); }
+  #cabecalho-02 .e1 { display: flex; justify-content: center; align-items: center; padding: var(--sp-3) var(--sp-3) var(--sp-3) var(--sp-3); }
+  #cabecalho-02 .e2 { display: flex; justify-content: space-between; align-items: center; }
+  #cabecalho-02 .e3 { display: flex; align-items: center; gap: var(--sp-2); }
+  #cabecalho-02 .e4 { font-size: var(--fs-sm); color: var(--cor-primaria); text-decoration: none; }
+  #cabecalho-02 .e5 { width: 72px; }
+  #cabecalho-02 .e6 { display: flex; align-items: center; gap: var(--sp-2); padding: var(--sp-1) var(--sp-6) var(--sp-1) var(--sp-1); border-radius: 999px; }
+  #cabecalho-02 .e7 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-16) var(--sp-8) var(--sp-8) var(--sp-8); }
+  #cabecalho-02 .e8 { background: var(--cor-texto); border-radius: var(--raio); }
+  #cabecalho-02 .e9 { display: flex; justify-content: space-between; }
+  #cabecalho-02 .e10 { display: flex; flex-direction: column; gap: var(--sp-6); }
+  #cabecalho-02 .e11 { display: flex; flex-direction: column; justify-content: center; }
+  #cabecalho-02 .e12 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e13 { display: flex; flex-direction: column; gap: var(--sp-3); }
+  #cabecalho-02 .e14 { display: flex; flex-direction: column; }
+  #cabecalho-02 .e15 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e16 { font-size: var(--fs-base); color: var(--cor-primaria-texto); text-decoration: none; }
+  #cabecalho-02 .e17 { display: flex; flex-direction: column; }
+  #cabecalho-02 .e18 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e19 { font-size: var(--fs-base); color: var(--cor-primaria-texto); text-decoration: none; }
+  #cabecalho-02 .e20 { display: flex; flex-direction: column; }
+  #cabecalho-02 .e21 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e22 { font-size: var(--fs-base); color: var(--cor-primaria-texto); text-decoration: none; }
+  #cabecalho-02 .e23 { display: flex; flex-direction: column; }
+  #cabecalho-02 .e24 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e25 { font-size: var(--fs-base); color: var(--cor-primaria-texto); text-decoration: none; }
+  #cabecalho-02 .e26 { display: flex; flex-direction: column; }
+  #cabecalho-02 .e27 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e28 { font-size: var(--fs-base); color: var(--cor-primaria-texto); text-decoration: none; }
+  #cabecalho-02 .e29 { display: flex; flex-direction: column; }
+  #cabecalho-02 .e30 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e31 { font-size: var(--fs-base); color: var(--cor-primaria-texto); text-decoration: none; }
+  #cabecalho-02 .e32 { display: flex; flex-direction: column; }
+  #cabecalho-02 .e33 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e34 { font-size: var(--fs-base); color: var(--cor-primaria-texto); text-decoration: none; }
+  #cabecalho-02 .e35 { display: flex; flex-direction: column; gap: var(--sp-6); }
+  #cabecalho-02 .e36 { display: flex; flex-direction: column; justify-content: center; }
+  #cabecalho-02 .e37 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e38 { display: flex; flex-direction: column; gap: var(--sp-3); }
+  #cabecalho-02 .e39 { display: flex; flex-direction: column; }
+  #cabecalho-02 .e40 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e41 { font-size: var(--fs-base); color: var(--cor-primaria-texto); text-decoration: none; }
+  #cabecalho-02 .e42 { display: flex; justify-content: center; align-items: center; gap: var(--sp-1); padding: var(--sp-3) var(--sp-4) var(--sp-3) var(--sp-4); font-size: var(--fs-sm); color: var(--cor-primaria); text-decoration: none; }
+  #cabecalho-02 .e43 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-2); }
+  #cabecalho-02 .e44 { display: flex; flex-direction: column; }
+  #cabecalho-02 .e45 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e46 { display: flex; flex-direction: column; }
+  #cabecalho-02 .e47 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e48 { display: flex; justify-content: flow-end; align-items: center; gap: var(--sp-2); font-size: var(--fs-sm); color: var(--cor-primaria); text-decoration: none; }
+  #cabecalho-02 .e49 { width: 24px; }
+  #cabecalho-02 .e50 { width: 24px; }
+  #cabecalho-02 .e51 { display: flex; justify-content: flow-end; align-items: center; gap: var(--sp-2); }
+  #cabecalho-02 .e52 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 0 0; font-size: var(--fs-sm); color: var(--cor-primaria); text-decoration: none; }
+  #cabecalho-02 .e53 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-4) var(--sp-8) var(--sp-4) var(--sp-8); }
+  #cabecalho-02 .e54 { display: flex; flex-direction: column; }
+  #cabecalho-02 .e55 { margin-top: 0; margin-bottom: 0; text-align: center; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #cabecalho-02 .e56 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); }
+  #cabecalho-02 .e57 { width: 16px; }
+  @media (max-width: 900px) {
+    #cabecalho-02 .e42 { display: none; }  /* no celular fica só logo + botão */
+    #cabecalho-02 .e2 { flex-direction: column; }
+    #cabecalho-02 .e6 { flex-direction: column; }
+    #cabecalho-02 .e7 { flex-direction: column; }
+    #cabecalho-02 .e7 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #cabecalho-02 .e9 { flex-direction: column; }
+    #cabecalho-02 .e48 { flex-direction: column; }
+    #cabecalho-02 .e53 { flex-direction: column; }
+    #cabecalho-02 .e53 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+  }
+  #cabecalho-02 .e52 { background: var(--cor-primaria); color: var(--cor-primaria-texto); border-radius: var(--raio); padding: var(--sp-3) var(--sp-6); }
+  #cabecalho-02 .e5 { width: 140px; }
+#hero-02 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-12); font-size: var(--fs-sm); color: var(--cor-texto-suave); background: var(--cor-texto); }
+  #hero-02 .e1 { display: flex; justify-content: center; align-items: flow-end; gap: var(--sp-2); padding: 0 var(--sp-12) var(--sp-16) var(--sp-12); }
+  #hero-02 .e2 { display: flex; justify-content: space-between; align-items: center; }
+  #hero-02 .e3 { display: flex; flex-direction: column; gap: var(--sp-8); }
+  #hero-02 .e4 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); }
+  #hero-02 .e5 { display: flex; flex-direction: column; justify-content: center; }
+  #hero-02 .e6 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-3xl); color: var(--cor-primaria-texto); letter-spacing: -0.03em; }
+  #hero-02 .e7 { display: flex; flex-direction: column; justify-content: center; }
+  #hero-02 .e8 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-primaria-texto); }
+  #hero-02 .e9 { display: flex; align-items: center; gap: var(--sp-6); }
+  #hero-02 .e10 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 0 0; font-size: var(--fs-sm); color: var(--cor-primaria); text-decoration: none; }
+  #hero-02 .e11 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-4) var(--sp-8) var(--sp-4) var(--sp-8); }
+  #hero-02 .e12 { display: flex; flex-direction: column; }
+  #hero-02 .e13 { margin-top: 0; margin-bottom: 0; text-align: center; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #hero-02 .e14 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); }
+  #hero-02 .e15 { width: 16px; }
+  #hero-02 .e16 { display: flex; justify-content: center; align-items: flow-end; gap: var(--sp-2); padding: 0 var(--sp-12) 0 var(--sp-12); background: var(--cor-texto); }
+  #hero-02 .e17 { display: flex; flex-direction: column; gap: var(--sp-8); }
+  #hero-02 .e18 { display: flex; align-items: center; gap: var(--sp-2); }
+  #hero-02 .e19 { display: flex; flex-direction: column; justify-content: center; }
+  #hero-02 .e20 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #hero-02 .e21 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); }
+  #hero-02 .e22 { display: flex; flex-direction: column; justify-content: center; align-items: center; background: var(--cor-texto); }
+  #hero-02 .e23 { display: flex; justify-content: center; align-items: center; }
+  #hero-02 .e24 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-4); padding: var(--sp-16) var(--sp-24) var(--sp-16) var(--sp-24); }
+  #hero-02 .e25 { display: flex; align-items: center; }
+  #hero-02 .e26 { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-6) var(--sp-8); margin: 0; padding: 0; list-style: none; }
+  #hero-02 .e27 { width: 120px; }
+  #hero-02 .e28 { width: 56px; }
+  #hero-02 .e29 { width: 80px; }
+  #hero-02 .e30 { width: 56px; }
+  #hero-02 .e31 { width: 56px; }
+  #hero-02 .e32 { width: 56px; }
+  #hero-02 .e33 { width: 56px; }
+  #hero-02 .e34 { width: 56px; }
+  #hero-02 .e35 { display: flex; justify-content: space-between; align-items: center; }
+  #hero-02 .e36 { display: flex; flex-direction: column; justify-content: space-between; align-items: center; }
+  @media (max-width: 900px) {
+    #hero-02 .e1 { flex-direction: column; }
+    #hero-02 .e1 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #hero-02 .e9 { flex-direction: column; }
+    #hero-02 .e11 { flex-direction: column; }
+    #hero-02 .e11 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #hero-02 .e16 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #hero-02 .e23 { flex-direction: column; }
+    #hero-02 .e24 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #hero-02 .e25 { flex-direction: column; }
+  }
+  #hero-02 .e10 { background: var(--cor-primaria); color: var(--cor-primaria-texto); border-radius: var(--raio); padding: var(--sp-3) var(--sp-6); }
+#servicos-02 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-24); padding-left: var(--sp-12); padding-right: var(--sp-12); font-size: var(--fs-sm); color: var(--cor-texto-suave); background: var(--cor-texto); }
+  #servicos-02 .e1 { display: flex; flex-direction: column; align-items: center; gap: var(--sp-24); }
+  #servicos-02 .e2 { display: flex; justify-content: center; align-items: flow-end; gap: var(--sp-16); padding: 0 var(--sp-8) 0 var(--sp-8); }
+  #servicos-02 .e3 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); }
+  #servicos-02 .e4 { display: flex; align-items: center; gap: var(--sp-2); }
+  #servicos-02 .e5 { width: 24px; }
+  #servicos-02 .e6 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e7 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #servicos-02 .e8 { width: 16px; }
+  #servicos-02 .e9 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e10 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-3xl); color: var(--cor-primaria-texto); letter-spacing: -0.02em; }
+  #servicos-02 .e11 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); }
+  #servicos-02 .e12 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e13 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-primaria-texto); }
+  #servicos-02 .e14 { display: flex; flex-direction: column; align-items: center; gap: var(--sp-4); }
+  #servicos-02 .e15 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); padding: var(--sp-12) var(--sp-12) var(--sp-12) var(--sp-12); }
+  #servicos-02 .e16 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); }
+  #servicos-02 .e17 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-2); background: var(--cor-texto); }
+  #servicos-02 .e18 { width: 24px; }
+  #servicos-02 .e19 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e20 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-2xl); color: var(--cor-primaria-texto); letter-spacing: -0.02em; }
+  #servicos-02 .e21 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e22 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #servicos-02 .e23 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); }
+  #servicos-02 .e24 { display: flex; align-items: center; gap: var(--sp-6); }
+  #servicos-02 .e25 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 var(--sp-1) 0; }
+  #servicos-02 .e26 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e27 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #servicos-02 .e28 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); }
+  #servicos-02 .e29 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); padding: var(--sp-8) var(--sp-8) var(--sp-8) var(--sp-8); }
+  #servicos-02 .e30 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); }
+  #servicos-02 .e31 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-2); background: var(--cor-texto); }
+  #servicos-02 .e32 { width: 24px; }
+  #servicos-02 .e33 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e34 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-xl); color: var(--cor-primaria-texto); }
+  #servicos-02 .e35 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e36 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #servicos-02 .e37 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); }
+  #servicos-02 .e38 { display: flex; align-items: center; gap: var(--sp-6); }
+  #servicos-02 .e39 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 var(--sp-1) 0; }
+  #servicos-02 .e40 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e41 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #servicos-02 .e42 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 var(--sp-1) 0; }
+  #servicos-02 .e43 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e44 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #servicos-02 .e45 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 var(--sp-1) 0; }
+  #servicos-02 .e46 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e47 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #servicos-02 .e48 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); padding: var(--sp-8) var(--sp-8) var(--sp-8) var(--sp-8); }
+  #servicos-02 .e49 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); }
+  #servicos-02 .e50 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-2); background: var(--cor-texto); }
+  #servicos-02 .e51 { width: 24px; }
+  #servicos-02 .e52 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e53 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-xl); color: var(--cor-primaria-texto); }
+  #servicos-02 .e54 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e55 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #servicos-02 .e56 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); }
+  #servicos-02 .e57 { display: flex; align-items: center; gap: var(--sp-6); }
+  #servicos-02 .e58 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 var(--sp-1) 0; }
+  #servicos-02 .e59 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e60 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #servicos-02 .e61 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 var(--sp-1) 0; }
+  #servicos-02 .e62 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e63 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #servicos-02 .e64 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 var(--sp-1) 0; }
+  #servicos-02 .e65 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e66 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #servicos-02 .e67 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); padding: var(--sp-8) var(--sp-8) var(--sp-8) var(--sp-8); }
+  #servicos-02 .e68 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); }
+  #servicos-02 .e69 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-2); background: var(--cor-texto); }
+  #servicos-02 .e70 { width: 24px; }
+  #servicos-02 .e71 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e72 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-xl); color: var(--cor-primaria-texto); }
+  #servicos-02 .e73 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e74 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #servicos-02 .e75 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-6); }
+  #servicos-02 .e76 { display: flex; align-items: center; gap: var(--sp-6); }
+  #servicos-02 .e77 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 var(--sp-1) 0; }
+  #servicos-02 .e78 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e79 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #servicos-02 .e80 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 var(--sp-1) 0; }
+  #servicos-02 .e81 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e82 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #servicos-02 .e83 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 var(--sp-1) 0; }
+  #servicos-02 .e84 { display: flex; flex-direction: column; justify-content: center; }
+  #servicos-02 .e85 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  @media (max-width: 900px) {
+    #servicos-02 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #servicos-02 .e2 { flex-direction: column; }
+    #servicos-02 .e2 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #servicos-02 .e4 { flex-direction: column; }
+    #servicos-02 .e15 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #servicos-02 .e24 { flex-direction: column; }
+    #servicos-02 .e28 { flex-direction: column; }
+    #servicos-02 .e29 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #servicos-02 .e38 { flex-direction: column; }
+    #servicos-02 .e48 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #servicos-02 .e57 { flex-direction: column; }
+    #servicos-02 .e67 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #servicos-02 .e76 { flex-direction: column; }
+  }
+#depoimentos-01 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-16); font-size: var(--fs-sm); color: var(--cor-texto); background: var(--cor-fundo-alt); }
+  #depoimentos-01 .e1 { width: 100%; max-width: 1200px; padding-left: var(--sp-6); padding-right: var(--sp-6); display: flex; flex-direction: column; gap: var(--sp-12); }
+  #depoimentos-01 .e2 { display: flex; flex-direction: column; gap: var(--sp-6); }
+  #depoimentos-01 .e3 { display: flex; flex-direction: column; justify-content: center; }
+  #depoimentos-01 .e4 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-3xl); color: var(--cor-texto); letter-spacing: -0.05em; }
+  #depoimentos-01 .e5 { display: flex; flex-direction: column; justify-content: center; }
+  #depoimentos-01 .e6 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-texto); }
+  #depoimentos-01 .e7 { width: 100%; max-width: 1200px; padding-left: var(--sp-6); padding-right: var(--sp-6); }
+  #depoimentos-01 .e9 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-6); margin: 0; padding: 0; list-style: none; }
+  #depoimentos-01 .e10 { display: flex; flex-direction: column; gap: var(--sp-6); padding: var(--sp-8) var(--sp-8) var(--sp-8) var(--sp-8); background: var(--cor-fundo); border-radius: var(--raio); }
+  #depoimentos-01 .e11 { display: flex; align-items: center; gap: var(--sp-3); }
+  #depoimentos-01 .e12 { width: 60px; aspect-ratio: 1; object-fit: cover; border-radius: 999px; }
+  #depoimentos-01 .e13 { display: flex; flex-direction: column; }
+  #depoimentos-01 .e14 { display: flex; flex-direction: column; justify-content: center; }
+  #depoimentos-01 .e15 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); font-weight: 700; color: var(--cor-texto); }
+  #depoimentos-01 .e16 { display: flex; flex-direction: column; justify-content: center; }
+  #depoimentos-01 .e17 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-texto); }
+  #depoimentos-01 .e18 { display: flex; flex-direction: column; justify-content: center; }
+  #depoimentos-01 .e19 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-texto); }
+  #depoimentos-01 .e20 { display: flex; justify-content: space-between; align-items: center; }
+  #depoimentos-01 .e21 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); }
+  #depoimentos-01 .e22 { text-align: center; font-size: var(--fs-sm); color: var(--cor-texto); text-decoration: none; background: var(--cor-texto); border-radius: var(--raio); }
+  #depoimentos-01 .e23 { text-align: center; width: 64px; }
+  @media (max-width: 900px) {
+    #depoimentos-01 .e9 { grid-template-columns: 1fr; }
+    #depoimentos-01 .e10 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #depoimentos-01 .e21 { flex-direction: column; }
+  }
+#faq-01 { font-size: var(--fs-sm); color: var(--cor-texto-suave); background: var(--cor-texto); }
+  #faq-01 .e1 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-24) var(--sp-8) var(--sp-24) var(--sp-8); background: var(--cor-texto); }
+  #faq-01 .e2 { display: flex; justify-content: center; gap: var(--sp-24); }
+  #faq-01 .e3 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-4); }
+  #faq-01 .e4 { display: flex; align-items: center; gap: var(--sp-2); }
+  #faq-01 .e5 { width: 24px; }
+  #faq-01 .e6 { display: flex; flex-direction: column; justify-content: center; }
+  #faq-01 .e7 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #faq-01 .e8 { width: 16px; }
+  #faq-01 .e9 { display: flex; flex-direction: column; justify-content: center; }
+  #faq-01 .e10 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-3xl); color: var(--cor-primaria); letter-spacing: -0.01em; }
+  #faq-01 .e11 { display: flex; flex-direction: column; justify-content: center; }
+  #faq-01 .e12 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-primaria-texto); }
+  #faq-01 .e13 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-primaria-texto); }
+  #faq-01 .e14 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-2); }
+  #faq-01 .e15 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); background: var(--cor-primaria); }
+  #faq-01 .e16 { display: flex; flex-direction: column; padding: var(--sp-6) var(--sp-6) var(--sp-6) var(--sp-6); background: var(--cor-primaria); }
+  #faq-01 .e17 { display: flex; align-items: center; gap: var(--sp-4); }
+  #faq-01 .e18 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-2); background: var(--cor-fundo-alt); border-radius: 999px; box-shadow: var(--sombra); }
+  #faq-01 .e19 { display: flex; flex-direction: column; justify-content: center; }
+  #faq-01 .e20 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-texto-suave); letter-spacing: -0.03em; }
+  #faq-01 .e21 { display: flex; flex-direction: column; justify-content: center; }
+  #faq-01 .e22 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-primaria-texto); letter-spacing: -0.03em; }
+  #faq-01 .e23 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); background: var(--cor-texto); border-radius: 999px; box-shadow: var(--sombra); }
+  #faq-01 .e24 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); background: var(--cor-fundo); border-radius: 999px; }
+  #faq-01 .e25 { background: var(--cor-texto); }
+  #faq-01 .e26 { display: flex; justify-content: center; gap: var(--sp-2); padding: 0 0 0 var(--sp-12); }
+  #faq-01 .e27 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-3) 0 0 0; }
+  #faq-01 .e28 { display: flex; flex-direction: column; justify-content: center; }
+  #faq-01 .e29 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-primaria-texto); }
+  #faq-01 .e30 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); background: var(--cor-primaria); }
+  #faq-01 .e31 { display: flex; flex-direction: column; padding: var(--sp-6) var(--sp-6) var(--sp-6) var(--sp-6); }
+  #faq-01 .e32 { display: flex; align-items: center; gap: var(--sp-4); }
+  #faq-01 .e33 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-2); background: var(--cor-fundo-alt); border-radius: 999px; box-shadow: var(--sombra); }
+  #faq-01 .e34 { display: flex; flex-direction: column; justify-content: center; }
+  #faq-01 .e35 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-sm); color: var(--cor-texto-suave); letter-spacing: -0.03em; }
+  #faq-01 .e36 { display: flex; flex-direction: column; justify-content: center; }
+  #faq-01 .e37 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-primaria-texto); letter-spacing: -0.03em; }
+  #faq-01 .e38 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); background: var(--cor-texto); border-radius: 999px; box-shadow: var(--sombra); }
+  #faq-01 .e39 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); background: var(--cor-fundo); border-radius: 999px; }
+  #faq-01 .e40 { background: var(--cor-texto); }
+  #faq-01 .e41 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 0 0; }
+  #faq-01 .e42 { background: var(--cor-fundo); border-radius: 999px; }
+  #faq-01 .e43 { display: flex; justify-content: center; gap: var(--sp-2); padding: 0 0 0 var(--sp-12); }
+  #faq-01 .e44 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-3) 0 0 0; }
+  #faq-01 .e45 { display: flex; flex-direction: column; justify-content: center; }
+  #faq-01 .e46 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-primaria-texto); }
+  #faq-01 .e47 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-1) var(--sp-1) var(--sp-1) var(--sp-1); }
+  #faq-01 .e48 { background: var(--cor-fundo); }
+  @media (max-width: 900px) {
+    #faq-01 .e1 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #faq-01 .e2 { flex-direction: column; }
+    #faq-01 .e4 { flex-direction: column; }
+    #faq-01 .e17 { flex-direction: column; }
+    #faq-01 .e23 { flex-direction: column; }
+    #faq-01 .e26 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #faq-01 .e30 { flex-direction: column; }
+    #faq-01 .e32 { flex-direction: column; }
+    #faq-01 .e38 { flex-direction: column; }
+    #faq-01 .e43 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+  }
+#contato-02 { font-size: var(--fs-sm); color: var(--cor-texto-suave); background: var(--cor-texto); }
+  #contato-02 .e1 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-24) var(--sp-8) var(--sp-24) var(--sp-8); background: var(--cor-texto); }
+  #contato-02 .e2 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-24); }
+  #contato-02 .e3 { display: flex; justify-content: space-between; align-items: center; }
+  #contato-02 .e4 { display: flex; flex-direction: column; justify-content: center; gap: var(--sp-4); }
+  #contato-02 .e5 { display: flex; align-items: center; gap: var(--sp-2); }
+  #contato-02 .e6 { width: 24px; }
+  #contato-02 .e7 { display: flex; flex-direction: column; justify-content: center; }
+  #contato-02 .e8 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #contato-02 .e9 { width: 16px; }
+  #contato-02 .e10 { display: flex; flex-direction: column; }
+  #contato-02 .e11 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-3xl); color: var(--cor-primaria-texto); letter-spacing: -0.02em; }
+  #contato-02 .e12 { display: flex; flex-direction: column; justify-content: center; }
+  #contato-02 .e13 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #contato-02 .e14 { display: flex; flex-direction: column; gap: var(--sp-4); padding: var(--sp-8) var(--sp-8) var(--sp-8) var(--sp-8); background: var(--cor-texto); }
+  #contato-02 .e15 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-4); }
+  #contato-02 .e16 { display: flex; flex-direction: column; gap: var(--sp-2); }
+  #contato-02 .e17 { display: flex; align-items: center; padding: var(--sp-4) var(--sp-6) var(--sp-4) var(--sp-6); background: var(--cor-texto); }
+  #contato-02 .e18 { display: flex; flex-direction: column; gap: var(--sp-2); }
+  #contato-02 .e19 { display: flex; align-items: center; padding: var(--sp-4) var(--sp-6) var(--sp-4) var(--sp-6); background: var(--cor-texto); }
+  #contato-02 .e20 { display: flex; justify-content: center; align-items: center; width: 100%; padding: 0; border: 0; border-radius: var(--raio); background: var(--cor-primaria); cursor: pointer; text-align: center; font-size: var(--fs-sm); font-weight: 600; text-decoration: none; }
+  #contato-02 .e21 { text-align: center; }
+  #contato-02 .e22 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: 0 0 0 0; text-align: center; font-size: var(--fs-sm); color: var(--cor-primaria-texto); text-decoration: none; }
+  #contato-02 .e23 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); padding: var(--sp-4) var(--sp-8) var(--sp-4) var(--sp-8); text-align: center; }
+  #contato-02 .e24 { display: flex; flex-direction: column; text-align: center; }
+  #contato-02 .e25 { margin-top: 0; margin-bottom: 0; text-align: center; font-size: var(--fs-sm); color: var(--cor-primaria-texto); }
+  #contato-02 .e26 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); text-align: center; }
+  #contato-02 .e27 { text-align: center; width: 16px; }
+  #contato-02 .e28 { background: var(--cor-texto); }
+  #contato-02 .e29 { display: flex; justify-content: space-between; }
+  #contato-02 .e30 { display: flex; flex-direction: column; justify-content: flow-end; gap: var(--sp-8); }
+  #contato-02 .e31 { display: flex; flex-direction: column; gap: var(--sp-6); }
+  #contato-02 .e32 { display: flex; justify-content: center; align-items: center; gap: var(--sp-2); }
+  #contato-02 .e33 { width: 72px; }
+  #contato-02 .e34 { display: flex; align-items: center; gap: var(--sp-2); }
+  #contato-02 .e35 { display: flex; flex-direction: column; }
+  #contato-02 .e36 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  #contato-02 .e37 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-2); font-size: var(--fs-sm); color: var(--cor-primaria); text-decoration: none; }
+  #contato-02 .e38 { background: var(--cor-fundo); }
+  #contato-02 .e39 { background: var(--cor-fundo); }
+  #contato-02 .e40 { display: flex; justify-content: space-between; }
+  #contato-02 .e41 { display: flex; flex-direction: column; gap: var(--sp-8); }
+  #contato-02 .e42 { display: flex; flex-direction: column; justify-content: center; }
+  #contato-02 .e43 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); font-weight: 700; color: var(--cor-primaria-texto); }
+  #contato-02 .e44 { display: flex; flex-direction: column; gap: var(--sp-4); }
+  #contato-02 .e45 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-2); font-size: var(--fs-sm); color: var(--cor-primaria); text-decoration: none; }
+  #contato-02 .e46 { display: flex; flex-direction: column; }
+  #contato-02 .e47 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-primaria-texto); }
+  #contato-02 .e48 { display: flex; flex-direction: column; }
+  #contato-02 .e49 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-primaria); }
+  #contato-02 .e50 { display: flex; flex-direction: column; gap: var(--sp-8); }
+  #contato-02 .e51 { display: flex; flex-direction: column; justify-content: center; }
+  #contato-02 .e52 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); font-weight: 700; color: var(--cor-primaria-texto); }
+  #contato-02 .e53 { display: flex; flex-direction: column; gap: var(--sp-4); }
+  #contato-02 .e54 { display: flex; flex-direction: column; }
+  #contato-02 .e55 { margin-top: 0; margin-bottom: 0; font-size: var(--fs-lg); color: var(--cor-primaria-texto); }
+  #contato-02 .e56 { font-size: var(--fs-lg); color: var(--cor-primaria-texto); text-decoration: none; }
+  #contato-02 .e57 { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: var(--sp-8); }
+  #contato-02 .e58 { background: var(--cor-texto); }
+  #contato-02 .e59 { display: flex; flex-direction: column; }
+  #contato-02 .e60 { margin-top: 0; margin-bottom: 0; text-align: center; font-size: var(--fs-base); color: var(--cor-primaria-texto); }
+  @media (max-width: 900px) {
+    #contato-02 .e1 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #contato-02 .e3 { flex-direction: column; }
+    #contato-02 .e5 { flex-direction: column; }
+    #contato-02 .e14 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #contato-02 .e23 { flex-direction: column; }
+    #contato-02 .e23 { padding-left: var(--sp-6); padding-right: var(--sp-6); }
+    #contato-02 .e29 { flex-direction: column; }
+    #contato-02 .e34 { flex-direction: column; }
+    #contato-02 .e40 { flex-direction: column; }
+  }
+  #contato-02 .e33 { width: 140px; }
+  </style>
+</head>
+<body>
+<section id="cabecalho-02" class="section">
+  <div class="e1">
+    <div class="e2">
+      <div class="e3">
+        <a class="e4" href="#hero-02">
+          <div>
+            <img class="e5" src="img/logo.png" alt="Clínica Sorriso Vivo">
+          </div>
+        </a>
+      </div>
+      <div class="e6">
+        <div>
+          <div class="e7">
+            <div class="e8">
+
+            </div>
+          </div>
+        </div>
+        <div>
+
+        </div>
+        
+        <div>
+          <a class="e42" href="#servicos-02">
+            <div class="e43">
+              <div class="e44">
+                <p class="e45">Tratamentos</p>
+              </div>
+              <div class="e46">
+              </div>
+            </div>
+          </a>
+        </div>
+        
+        <div>
+          <a class="e42" href="#depoimentos-01">
+            <div class="e43">
+              <div class="e44">
+                <p class="e45">Pacientes</p>
+              </div>
+              <div class="e46">
+              </div>
+            </div>
+          </a>
+        </div>
+        
+        <div>
+          <a class="e42" href="#faq-01">
+            <div class="e43">
+              <div class="e44">
+                <p class="e45">Dúvidas</p>
+              </div>
+              <div class="e46">
+              </div>
+            </div>
+          </a>
+        </div>
+        
+        <div>
+          <a class="e42" href="#contato-02">
+            <div class="e43">
+              <div class="e44">
+                <p class="e45">Contato</p>
+              </div>
+              <div class="e46">
+              </div>
+            </div>
+          </a>
+        </div>
+        
+        <div>
+        </div>
+      </div>
+      <div class="e51">
+        <div>
+          <a class="e52" href="https://wa.me/5551998765432">
+            <div class="e53">
+              <div class="e54">
+                <p class="e55">Agendar avaliação</p>
+              </div>
+              <div class="e56">
+                <svg class="e57" role="presentation" viewBox="0 0 24 24"><use href="#1173457374"></use></svg>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="hero-02" class="section">
+  <section class="e1">
+    <div>
+
+    </div>
+    <div class="e2">
+      <div class="e3">
+        <div class="e4">
+          <div class="e5">
+            <h1 class="e6">Seu sorriso cuidado sem pressa e sem dor</h1>
+          </div>
+          <div class="e7">
+            <p class="e8">Avaliação completa com dentista especialista e plano de tratamento claro, sem surpresas no valor.</p>
+          </div>
+        </div>
+        <div class="e9">
+          
+          <div>
+            <a class="e10" href="https://wa.me/5551998765432">
+              <div class="e11">
+                <div class="e12">
+                  <p class="e13">Agendar avaliação</p>
+                </div>
+                <div class="e14">
+                  <svg class="e15" role="presentation" viewBox="0 0 24 24"><use href="#1173457374"></use></svg>
+                </div>
+              </div>
+            </a>
+          </div>
+          
+          <div>
+            <a class="e10" href="#servicos-02">
+              <div class="e11">
+                <div class="e12">
+                  <p class="e13">Ver tratamentos</p>
+                </div>
+                <div class="e14">
+                  <svg class="e15" role="presentation" viewBox="0 0 24 24"><use href="#1173457374"></use></svg>
+                </div>
+              </div>
+            </a>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="e16">
+    <div class="e17">
+      <div class="e18">
+        <div class="e19">
+          <p class="e20">Atendemos os principais convênios</p>
+        </div>
+      </div>
+      <div class="e21">
+        <section class="e22">
+          <div class="e23">
+            <div>
+              <div class="e24">
+                <div>
+                  <section class="e25">
+                    <div>
+                      <ul class="e26">
+                        
+                        <li><img class="e27" src="img/convenio1.png" alt="Convênio DentalPrev"></li>
+                        
+                        <li><img class="e27" src="img/convenio2.png" alt="Convênio OdontoMais"></li>
+                        
+                        <li><img class="e27" src="img/convenio3.png" alt="Convênio Uniodonto"></li>
+                        
+                        <li><img class="e27" src="img/convenio4.png" alt="Convênio SorriPlan"></li>
+                        
+                      </ul>
+                    </div>
+                  </section>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+</section>
+
+<section id="servicos-02" class="section">
+  <div class="e1">
+    <div class="e2">
+      <div class="e3">
+        <div>
+          <div class="e4">
+            <div class="e6">
+              <p class="e7">Tratamentos</p>
+            </div>
+          </div>
+        </div>
+        <div class="e9">
+          <h2 class="e10">Do check-up ao implante, tudo em um só lugar</h2>
+        </div>
+      </div>
+      <div class="e11">
+        <div class="e12">
+          <p class="e13">Cada tratamento começa com uma avaliação gratuita e um plano por escrito, com prazos e valores combinados antes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="e14">
+    <div>
+      <div class="e15">
+        <div class="e16">
+          <div class="e17">
+            <svg class="e18" role="presentation" viewBox="0 0 24 24"><use href="#2784223275"></use></svg>
+          </div>
+          <div class="e19">
+            <h1 class="e20">Implantes</h1>
+          </div>
+          <div class="e21">
+            <p class="e22">Reposição de dentes com planejamento digital e acompanhamento do início ao fim, para você voltar a mastigar e sorrir com segurança.</p>
+          </div>
+        </div>
+        <div class="e23">
+          <div class="e24">
+            
+            <div class="e25">
+              <div class="e26">
+                <p class="e27">Planejamento digital</p>
+              </div>
+            </div>
+            
+            <div class="e25">
+              <div class="e26">
+                <p class="e27">Sem dor</p>
+              </div>
+            </div>
+            
+            <div class="e25">
+              <div class="e26">
+                <p class="e27">Parcelado</p>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="e28">
+      <div>
+        <div class="e29">
+          <div class="e30">
+            <div class="e31">
+              <svg class="e32" role="presentation" viewBox="0 0 24 24"><use href="#3076148817"></use></svg>
+            </div>
+            <div class="e33">
+              <h4 class="e34">Ortodontia</h4>
+            </div>
+            <div class="e35">
+              <p class="e36">Aparelhos fixos e alinhadores transparentes para corrigir a mordida com discrição.</p>
+            </div>
+          </div>
+          <div class="e37">
+            <div class="e38">
+              <div class="e39">
+                <div class="e40">
+                  <p class="e41">Alinhadores</p>
+                </div>
+              </div>
+              <div class="e42">
+                <div class="e43">
+                  <p class="e44">Fixos</p>
+                </div>
+              </div>
+              <div class="e45">
+                <div class="e46">
+                  <p class="e47">Adultos</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="e48">
+          <div class="e49">
+            <div class="e50">
+              <svg class="e51" role="presentation" viewBox="0 0 24 24"><use href="#987190984"></use></svg>
+            </div>
+            <div class="e52">
+              <h4 class="e53">Clareamento</h4>
+            </div>
+            <div class="e54">
+              <p class="e55">Clareamento em consultório ou caseiro supervisionado, com resultado natural.</p>
+            </div>
+          </div>
+          <div class="e56">
+            <div class="e57">
+              <div class="e58">
+                <div class="e59">
+                  <p class="e60">Consultório</p>
+                </div>
+              </div>
+              <div class="e61">
+                <div class="e62">
+                  <p class="e63">Caseiro</p>
+                </div>
+              </div>
+              <div class="e64">
+                <div class="e65">
+                  <p class="e66">Seguro</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="e67">
+          <div class="e68">
+            <div class="e69">
+              <svg class="e70" role="presentation" viewBox="0 0 24 24"><use href="#1959271935"></use></svg>
+            </div>
+            <div class="e71">
+              <h4 class="e72">Limpeza e prevenção</h4>
+            </div>
+            <div class="e73">
+              <p class="e74">Limpeza profissional e revisão periódica para evitar problemas antes que apareçam.</p>
+            </div>
+          </div>
+          <div class="e75">
+            <div class="e76">
+              <div class="e77">
+                <div class="e78">
+                  <p class="e79">Profilaxia</p>
+                </div>
+              </div>
+              <div class="e80">
+                <div class="e81">
+                  <p class="e82">Revisão</p>
+                </div>
+              </div>
+              <div class="e83">
+                <div class="e84">
+                  <p class="e85">Flúor</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="e28">
+      <div>
+        <div class="e29">
+          <div class="e30">
+            <div class="e31">
+              <svg class="e32" role="presentation" viewBox="0 0 24 24"><use href="#3076148817"></use></svg>
+            </div>
+            <div class="e33">
+              <h4 class="e34">Tratamento de canal</h4>
+            </div>
+            <div class="e35">
+              <p class="e36">Endodontia com anestesia eficaz e equipamentos que deixam o tratamento mais rápido.</p>
+            </div>
+          </div>
+          <div class="e37">
+            <div class="e38">
+              <div class="e39">
+                <div class="e40">
+                  <p class="e41">Endodontia</p>
+                </div>
+              </div>
+              <div class="e42">
+                <div class="e43">
+                  <p class="e44">Rápido</p>
+                </div>
+              </div>
+              <div class="e45">
+                <div class="e46">
+                  <p class="e47">Sem dor</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="e48">
+          <div class="e49">
+            <div class="e50">
+              <svg class="e51" role="presentation" viewBox="0 0 24 24"><use href="#987190984"></use></svg>
+            </div>
+            <div class="e52">
+              <h4 class="e53">Odontopediatria</h4>
+            </div>
+            <div class="e54">
+              <p class="e55">Atendimento para crianças em ambiente acolhedor, com dentista especializada.</p>
+            </div>
+          </div>
+          <div class="e56">
+            <div class="e57">
+              <div class="e58">
+                <div class="e59">
+                  <p class="e60">Crianças</p>
+                </div>
+              </div>
+              <div class="e61">
+                <div class="e62">
+                  <p class="e63">Prevenção</p>
+                </div>
+              </div>
+              <div class="e64">
+                <div class="e65">
+                  <p class="e66">Acolhedor</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="e67">
+          <div class="e68">
+            <div class="e69">
+              <svg class="e70" role="presentation" viewBox="0 0 24 24"><use href="#1959271935"></use></svg>
+            </div>
+            <div class="e71">
+              <h4 class="e72">Urgências</h4>
+            </div>
+            <div class="e73">
+              <p class="e74">Horários reservados todos os dias para dor de dente, fraturas e emergências.</p>
+            </div>
+          </div>
+          <div class="e75">
+            <div class="e76">
+              <div class="e77">
+                <div class="e78">
+                  <p class="e79">Dor</p>
+                </div>
+              </div>
+              <div class="e80">
+                <div class="e81">
+                  <p class="e82">Fraturas</p>
+                </div>
+              </div>
+              <div class="e83">
+                <div class="e84">
+                  <p class="e85">No mesmo dia</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<section id="depoimentos-01" class="section">
+  <div class="e1">
+    <div class="e2">
+      <div class="e3">
+        <h2 class="e4">Quem já sorri com a gente</h2>
+      </div>
+      <div class="e5">
+        <p class="e6">Mais de mil pacientes atendidos na zona sul de Porto Alegre. Veja o que alguns deles contam sobre a experiência.</p>
+      </div>
+    </div>
+  </div>
+  <div>
+    <div class="e7">
+      <div>
+        <section class="e8">
+          <div>
+            <ul class="e9">
+              
+              <div>
+                <div class="e10">
+                  <div class="e11">
+                    <div>
+                      <div>
+                        <img class="e12" src="img/paciente1.png" alt="Mariana Costa">
+                      </div>
+                    </div>
+                    <div class="e13">
+                      <div class="e14">
+                        <p class="e15">Mariana Costa</p>
+                      </div>
+                      <div class="e16">
+                        <p class="e17">Tristeza, Porto Alegre</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e18">
+                    <p class="e19">&quot;Fiz meu implante sem sentir dor e com tudo explicado antes. Atendimento impecável.&quot;</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div>
+                <div class="e10">
+                  <div class="e11">
+                    <div>
+                      <div>
+                        <img class="e12" src="img/paciente2.png" alt="Roberto Alves">
+                      </div>
+                    </div>
+                    <div class="e13">
+                      <div class="e14">
+                        <p class="e15">Roberto Alves</p>
+                      </div>
+                      <div class="e16">
+                        <p class="e17">Ipanema, Porto Alegre</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e18">
+                    <p class="e19">&quot;Finalmente uma clínica pontual. O orçamento foi exatamente o combinado.&quot;</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div>
+                <div class="e10">
+                  <div class="e11">
+                    <div>
+                      <div>
+                        <img class="e12" src="img/paciente3.png" alt="Juliana Prado">
+                      </div>
+                    </div>
+                    <div class="e13">
+                      <div class="e14">
+                        <p class="e15">Juliana Prado</p>
+                      </div>
+                      <div class="e16">
+                        <p class="e17">Cavalhada, Porto Alegre</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="e18">
+                    <p class="e19">&quot;Meus filhos adoram a dentista. Nunca imaginei ouvir isso deles.&quot;</p>
+                  </div>
+                </div>
+              </div>
+              
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq-01" class="section">
+  <section class="e1">
+    <div class="e2">
+      <div class="e3">
+        <div>
+          <div class="e4">
+            <div class="e6">
+              <p class="e7">Dúvidas</p>
+            </div>
+          </div>
+        </div>
+        <div class="e9">
+          <h2 class="e10">Perguntas frequentes</h2>
+        </div>
+        <div class="e11">
+          <p class="e12">Respostas rápidas para as dúvidas mais comuns.</p>
+          <p class="e13">Não achou a sua? Chame no WhatsApp.</p>
+        </div>
+      </div>
+      <div>
+        <div class="e14">
+          
+          <div>
+            <div class="e30">
+              <div class="e31">
+                <div class="e32">
+                  <div class="e33">
+                    <div class="e34">
+                      <p class="e35">01</p>
+                    </div>
+                  </div>
+                  <div class="e36">
+                    <p class="e37">Vocês atendem convênio?</p>
+                  </div>
+                  <div class="e38">
+                    <div class="e39">
+                      <div class="e40">
+
+                      </div>
+                    </div>
+                    <div class="e41">
+                      <div class="e42">
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="e43">
+                  <div class="e44">
+                    <div class="e45">
+                      <p class="e46">Sim. Atendemos os principais convênios odontológicos e também particular, com parcelamento em até 12 vezes.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="e47">
+                <div class="e48">
+
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div>
+            <div class="e30">
+              <div class="e31">
+                <div class="e32">
+                  <div class="e33">
+                    <div class="e34">
+                      <p class="e35">02</p>
+                    </div>
+                  </div>
+                  <div class="e36">
+                    <p class="e37">Quanto custa a avaliação?</p>
+                  </div>
+                  <div class="e38">
+                    <div class="e39">
+                      <div class="e40">
+
+                      </div>
+                    </div>
+                    <div class="e41">
+                      <div class="e42">
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="e43">
+                  <div class="e44">
+                    <div class="e45">
+                      <p class="e46">A primeira avaliação é gratuita e inclui exame clínico e plano de tratamento por escrito.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="e47">
+                <div class="e48">
+
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div>
+            <div class="e30">
+              <div class="e31">
+                <div class="e32">
+                  <div class="e33">
+                    <div class="e34">
+                      <p class="e35">03</p>
+                    </div>
+                  </div>
+                  <div class="e36">
+                    <p class="e37">Fazem atendimento de urgência?</p>
+                  </div>
+                  <div class="e38">
+                    <div class="e39">
+                      <div class="e40">
+
+                      </div>
+                    </div>
+                    <div class="e41">
+                      <div class="e42">
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="e43">
+                  <div class="e44">
+                    <div class="e45">
+                      <p class="e46">Sim. Reservamos horários diários para dor e urgências. Chame no WhatsApp.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="e47">
+                <div class="e48">
+
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div>
+            <div class="e30">
+              <div class="e31">
+                <div class="e32">
+                  <div class="e33">
+                    <div class="e34">
+                      <p class="e35">04</p>
+                    </div>
+                  </div>
+                  <div class="e36">
+                    <p class="e37">Atendem crianças?</p>
+                  </div>
+                  <div class="e38">
+                    <div class="e39">
+                      <div class="e40">
+
+                      </div>
+                    </div>
+                    <div class="e41">
+                      <div class="e42">
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="e43">
+                  <div class="e44">
+                    <div class="e45">
+                      <p class="e46">Sim, temos odontopediatra e um consultório preparado para os pequenos.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="e47">
+                <div class="e48">
+
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+</section>
+
+<section id="contato-02" class="section">
+  <div class="e1">
+    <div class="e2">
+      <div class="e3">
+        <div class="e4">
+          <div>
+            <div class="e5">
+              <div class="e7">
+                <p class="e8">Contato</p>
+              </div>
+            </div>
+          </div>
+          <div class="e10">
+            <h2 class="e11">Agende sua avaliação gratuita</h2>
+          </div>
+          <div class="e12">
+            <p class="e13">Deixe seu nome e WhatsApp que retornamos ainda hoje.</p>
+          </div>
+        </div>
+        <form action="mailto:contato@sorrisovivo.com.br" method="POST" class="e14">
+          <div class="e15">
+            <label class="e16">
+              <div class="e17">
+                <input type="text" name="nome" placeholder="Seu nome">
+              </div>
+            </label>
+            <label class="e18">
+              <div class="e19">
+                <input type="text" name="whatsapp" placeholder="Seu WhatsApp">
+              </div>
+            </label>
+          </div>
+          <div>
+            <button class="e20" type="submit">
+              <div class="e21">
+                <span class="e22">
+                  <div class="e23">
+                    <div class="e24">
+                      <p class="e25">Quero agendar</p>
+                    </div>
+                    <div class="e26">
+                      <svg class="e27" role="presentation" viewBox="0 0 24 24"><use href="#1173457374"></use></svg>
+                    </div>
+                  </div>
+                </span>
+              </div>
+            </button>
+          </div>
+        </form>
+      </div>
+      <div class="e28">
+
+      </div>
+      <div class="e29">
+        <div class="e30">
+          <div class="e31">
+            <div class="e32">
+              <div>
+                <img class="e33" src="img/logo.png" alt="Clínica Sorriso Vivo">
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="e40">
+          <div class="e41">
+            <div class="e42">
+              <p class="e43">Navegue</p>
+            </div>
+            <div class="e44">
+              
+              <div>
+                <a class="e45" href="#servicos-02">
+                  <div class="e46">
+                    <p class="e47">Tratamentos</p>
+                  </div>
+                  <div class="e48">
+                  </div>
+                </a>
+              </div>
+              
+              <div>
+                <a class="e45" href="#depoimentos-01">
+                  <div class="e46">
+                    <p class="e47">Pacientes</p>
+                  </div>
+                  <div class="e48">
+                  </div>
+                </a>
+              </div>
+              
+              <div>
+                <a class="e45" href="#faq-01">
+                  <div class="e46">
+                    <p class="e47">Dúvidas</p>
+                  </div>
+                  <div class="e48">
+                  </div>
+                </a>
+              </div>
+              
+            </div>
+          </div>
+          <div class="e50">
+            <div class="e51">
+              <p class="e52">Contato</p>
+            </div>
+            <div class="e53">
+              
+              <div class="e54">
+                <p class="e55">
+                  <a class="e56" href="https://wa.me/5551998765432">(51) 99876-5432</a>
+                </p>
+              </div>
+              
+              <div class="e54">
+                <p class="e55">
+                  <a class="e56" href="mailto:contato@sorrisovivo.com.br">contato@sorrisovivo.com.br</a>
+                </p>
+              </div>
+              
+              <div class="e54">
+                <p class="e55">
+                  <a class="e56" href="https://maps.google.com/?q=Av.+Wenceslau+Escobar+1500+Porto+Alegre">Av. Wenceslau Escobar, 1500 - Tristeza, Porto Alegre - RS</a>
+                </p>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="e57">
+        <div class="e58">
+
+        </div>
+        <div class="e59">
+          <p class="e60">© 2026 Clínica Sorriso Vivo. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
