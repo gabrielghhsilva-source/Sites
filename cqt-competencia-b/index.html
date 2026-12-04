@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CQT | Sua experiência vira diploma técnico reconhecido pelo MEC</title>
+  <meta name="description" content="Certificação por competência: diploma técnico reconhecido pelo MEC e registrado no SISTEC em até 30 dias para quem tem experiência na área.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <style>
+/* Base compartilhada. Todas as seções usam estas variáveis. Grade de 4px. */
+:root {
+  --cor-primaria: #2563eb;
+  --cor-primaria-texto: #ffffff;
+  --cor-fundo: #ffffff;
+  --cor-fundo-alt: #f3f4f6;
+  --cor-texto: #111827;
+  --cor-texto-suave: #4b5563;
+  --fonte-titulo: "Inter", system-ui, sans-serif;
+  --fonte-corpo: "Inter", system-ui, sans-serif;
+  --fs-sm: 14px; --fs-base: 16px; --fs-lg: 20px; --fs-xl: 28px; --fs-2xl: 40px; --fs-3xl: 56px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-6: 24px; --sp-8: 32px;
+  --sp-12: 48px; --sp-16: 64px; --sp-24: 96px;
+  --titulo-peso: 700; --titulo-espaco: -0.02em;
+  --raio: 8px;
+  --sombra: 0 4px 12px rgba(0,0,0,.08);
+  --container: 1120px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: var(--fonte-corpo); font-size: var(--fs-base); line-height: 1.6; color: var(--cor-texto); background: var(--cor-fundo); }
+h1, h2, h3 { font-family: var(--fonte-titulo); font-weight: var(--titulo-peso); letter-spacing: var(--titulo-espaco); line-height: 1.15; margin: 0 0 var(--sp-4); text-wrap: balance; }
+h1 { font-size: var(--fs-3xl); } h2 { font-size: var(--fs-2xl); } h3 { font-size: var(--fs-xl); }
+p { margin: 0 0 var(--sp-4); color: var(--cor-texto-suave); }
+img { max-width: 100%; height: auto; display: block; }
+h4, h5, h6, figure, blockquote, ul, ol, dl, dd { margin: 0; }
+input, textarea, select, button { font: inherit; padding: var(--sp-2) var(--sp-3); }
+a { color: inherit; text-underline-offset: 3px; transition: color .2s ease, background-color .2s ease, opacity .2s ease; }
+::selection { background: var(--cor-primaria); color: var(--cor-primaria-texto); }
+:focus-visible { outline: 2px solid var(--cor-primaria); outline-offset: 3px; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+p { text-wrap: pretty; }
+.container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 var(--sp-6); }
+.section { padding: var(--sp-24) 0; }
+.section--alt { background: var(--cor-fundo-alt); }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-12); align-items: center; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-8); }
+.btn { display: inline-block; padding: var(--sp-3) var(--sp-6); background: var(--cor-primaria); color: var(--cor-primaria-texto); border-radius: var(--raio); text-decoration: none; font-weight: 600; transition: transform .2s ease, box-shadow .2s ease; }
+.btn { border: 0; cursor: pointer; line-height: 1.2; text-align: center; }
+.btn--contorno { background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px currentColor; }
+.btn:hover { transform: translateY(-1px); box-shadow: var(--sombra); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
+[id] { scroll-margin-top: var(--sp-24); }
+.escuro { background: var(--cor-texto); color: var(--cor-primaria-texto); }
+.escuro p { color: color-mix(in srgb, var(--cor-primaria-texto) 78%, var(--cor-texto)); }
+.alt { background: var(--cor-fundo-alt); }
+.etiqueta { display: inline-block; margin: 0 0 var(--sp-3); font-size: var(--fs-sm); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--cor-primaria); }
+.escuro .etiqueta { color: color-mix(in srgb, var(--cor-primaria-texto) 75%, var(--cor-texto)); }
+.tag { display: inline-block; padding: var(--sp-1) var(--sp-3); border-radius: 999px; font-size: var(--fs-sm); background: color-mix(in srgb, var(--cor-primaria) 12%, transparent); color: var(--cor-texto); }
+.escuro .tag { background: color-mix(in srgb, var(--cor-primaria-texto) 12%, transparent); color: inherit; }
+.campo { display: grid; gap: var(--sp-2); font-size: var(--fs-sm); font-weight: 600; }
+.campo input, .campo textarea { width: 100%; padding: var(--sp-3) var(--sp-4); border: 1px solid color-mix(in srgb, currentColor 28%, transparent); border-radius: var(--raio); background: transparent; color: inherit; font-size: var(--fs-base); font-weight: 400; }
+.campo input:focus, .campo textarea:focus { outline: none; border-color: var(--cor-primaria); box-shadow: 0 0 0 3px color-mix(in srgb, var(--cor-primaria) 25%, transparent); }
+.campo ::placeholder { color: currentColor; opacity: .7; }
+@media (max-width: 900px) {
+  .grid-2, .grid-3 { grid-template-columns: 1fr; gap: var(--sp-8); }
+  .section { padding: var(--sp-16) 0; }
+  h1 { font-size: var(--fs-2xl); } h2 { font-size: var(--fs-xl); }
+}
+
+/* advocacia, contabilidade, consultoria, seguros: sério e institucional */
+:root {
+  --cor-primaria: #1e3a5f;
+  --cor-primaria-texto: #ffffff;
+  --cor-fundo: #ffffff;
+  --cor-fundo-alt: #f3f5f8;
+  --cor-texto: #14213d;
+  --cor-texto-suave: #4a5568;
+  --fonte-titulo: "Source Serif 4", Georgia, serif;
+  --fonte-corpo: "Source Sans 3", system-ui, sans-serif;
+  --titulo-peso: 600;
+  --titulo-espaco: -0.01em;
+  --raio: 4px;
+  --sombra: 0 6px 20px rgba(20, 33, 61, .08);
+}
+
+#hero-02 { padding: var(--sp-24) 0 var(--sp-16); background: radial-gradient(60% 70% at 85% 15%, color-mix(in srgb, var(--cor-primaria) 45%, transparent), transparent 70%), var(--cor-texto); }
+  #hero-02 h1 { max-width: 16ch; margin-bottom: var(--sp-6); }
+  #hero-02 .desc { max-width: 52ch; font-size: var(--fs-lg); margin-bottom: var(--sp-8); }
+  #hero-02 .botoes { display: flex; flex-wrap: wrap; gap: var(--sp-3); }
+  #hero-02 .botoes .btn + .btn { background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, currentColor 45%, transparent); }
+  #hero-02 .logos { margin-top: var(--sp-24); padding-top: var(--sp-8); border-top: 1px solid color-mix(in srgb, var(--cor-primaria-texto) 15%, transparent); }
+  #hero-02 .logos p { margin-bottom: var(--sp-6); font-size: var(--fs-sm); }
+  #hero-02 .logos ul { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-8) var(--sp-12); list-style: none; padding: 0; }
+  #hero-02 .logos img { height: 32px; width: auto; filter: grayscale(1) brightness(1.6); opacity: .75; }
+  @media (max-width: 900px) {
+    #hero-02 { padding: var(--sp-16) 0 var(--sp-12); }
+    #hero-02 .logos { margin-top: var(--sp-16); }
+    #hero-02 .botoes .btn { flex: 1 1 100%; }
+  }
+#servicos-02 .cabeca { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-8) var(--sp-16); align-items: end; margin-bottom: var(--sp-12); }
+  #servicos-02 .cabeca h2 { margin: 0; }
+  #servicos-02 .cabeca p:last-child { margin: 0; max-width: 48ch; }
+  #servicos-02 .destaque { display: grid; grid-template-columns: 2fr 1fr; gap: var(--sp-8); align-items: end; padding: var(--sp-12); margin-bottom: var(--sp-4); border-radius: var(--raio); }
+  #servicos-02 .destaque h3 { font-size: var(--fs-2xl); }
+  #servicos-02 .destaque p { margin: 0; max-width: 56ch; }
+  #servicos-02 .tags { display: flex; flex-wrap: wrap; gap: var(--sp-2); list-style: none; padding: 0; }
+  #servicos-02 .destaque .tags { justify-content: flex-end; }
+  #servicos-02 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-4); }
+  #servicos-02 .linha { display: contents; }
+  #servicos-02 .card { display: flex; flex-direction: column; padding: var(--sp-8); border-radius: var(--raio); background: var(--cor-fundo); }
+  #servicos-02 .card h3 { font-size: var(--fs-lg); margin-bottom: var(--sp-2); }
+  #servicos-02 .card p { flex: 1; font-size: var(--fs-sm); margin-bottom: var(--sp-6); }
+  @media (max-width: 900px) {
+    #servicos-02 .cabeca, #servicos-02 .destaque { grid-template-columns: 1fr; }
+    #servicos-02 .destaque { padding: var(--sp-8) var(--sp-6); }
+    #servicos-02 .destaque h3 { font-size: var(--fs-xl); }
+    #servicos-02 .destaque .tags { justify-content: flex-start; }
+    #servicos-02 .cards { grid-template-columns: 1fr; }
+    #servicos-02 .card { padding: var(--sp-6); }
+  }
+#faq-01 .grade { display: grid; grid-template-columns: 5fr 7fr; gap: var(--sp-16); align-items: start; }
+  #faq-01 .cabeca { position: sticky; top: var(--sp-24); }
+  #faq-01 .cabeca p:last-child { margin: 0; }
+  #faq-01 .lista { list-style: none; padding: 0; border-top: 1px solid color-mix(in srgb, var(--cor-texto) 15%, transparent); }
+  #faq-01 .lista li { border-bottom: 1px solid color-mix(in srgb, var(--cor-texto) 15%, transparent); }
+  #faq-01 summary { display: flex; align-items: baseline; gap: var(--sp-4); padding: var(--sp-6) 0; cursor: pointer; list-style: none; font-size: var(--fs-lg); font-weight: 600; color: var(--cor-texto); }
+  #faq-01 summary::-webkit-details-marker { display: none; }
+  #faq-01 .numero { flex: none; font-size: var(--fs-sm); font-variant-numeric: tabular-nums; color: var(--cor-primaria); }
+  #faq-01 .pergunta { flex: 1; }
+  #faq-01 summary::after { content: "+"; flex: none; font-size: var(--fs-xl); line-height: 1; color: var(--cor-primaria); transition: transform .2s ease; }
+  #faq-01 details[open] summary::after { transform: rotate(45deg); }
+  #faq-01 .resposta { margin: 0; padding: 0 0 var(--sp-6) var(--sp-8); max-width: 60ch; }
+  @media (max-width: 900px) {
+    #faq-01 .grade { grid-template-columns: 1fr; gap: var(--sp-8); }
+    #faq-01 .cabeca { position: static; }
+    #faq-01 summary { font-size: var(--fs-base); }
+    #faq-01 .resposta { padding-left: 0; }
+  }
+#contato-02 { padding: var(--sp-24) 0 var(--sp-8); }
+  #contato-02 .chamada { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-16); align-items: center; }
+  #contato-02 .chamada p { max-width: 44ch; }
+  #contato-02 form { display: grid; gap: var(--sp-4); padding: var(--sp-8); border-radius: calc(var(--raio) * 2); background: color-mix(in srgb, var(--cor-primaria-texto) 6%, var(--cor-texto)); }
+  #contato-02 .btn { width: 100%; padding: var(--sp-4) var(--sp-6); }
+  #contato-02 .rodape { display: grid; grid-template-columns: 2fr 1fr 1.5fr; gap: var(--sp-8); margin-top: var(--sp-24); padding-top: var(--sp-12); border-top: 1px solid color-mix(in srgb, var(--cor-primaria-texto) 15%, transparent); }
+  #contato-02 .rodape img { height: 32px; width: auto; }
+  #contato-02 .rodape h3 { margin-bottom: var(--sp-4); font-size: var(--fs-base); }
+  #contato-02 .rodape ul { display: grid; gap: var(--sp-3); list-style: none; padding: 0; font-size: var(--fs-sm); }
+  #contato-02 .rodape a { text-decoration: none; opacity: .8; }
+  #contato-02 .rodape a:hover { opacity: 1; text-decoration: underline; }
+  #contato-02 .copy { margin: var(--sp-12) 0 0; font-size: var(--fs-sm); }
+  @media (max-width: 900px) {
+    #contato-02 { padding-top: var(--sp-16); }
+    #contato-02 .chamada, #contato-02 .rodape { grid-template-columns: 1fr; gap: var(--sp-8); }
+    #contato-02 form { padding: var(--sp-6); }
+    #contato-02 .rodape { margin-top: var(--sp-16); }
+  }
+  </style>
+</head>
+<body>
+<section id="hero-02" class="escuro">
+  <div class="container">
+    <h1>Experiência vira diploma técnico em até 30 dias</h1>
+    <p class="desc">Para quem tem 12+ meses de experiência na área (enfermagem: 24). De R$1.500 por 6x de R$216/mês ou R$1.100 à vista no PIX.</p>
+    <div class="botoes">
+      
+      <a class="btn" href="https://competencia.cursoscqt.com.br/contato">Quero meu diploma</a>
+      
+      <a class="btn" href="https://sistec.mec.gov.br/consultapublicaunidadeensino">Consultar no SISTEC</a>
+      
+    </div>
+    <div class="logos">
+      <p>Reconhecimento e registro oficiais</p>
+      <ul>
+        
+        <li><img src="img/selo-mec.svg" alt="Diploma reconhecido pelo MEC"></li>
+        
+        <li><img src="img/selo-sistec.svg" alt="Diploma registrado no SISTEC"></li>
+        
+        <li><img src="img/selo-cee.svg" alt="Escola autorizada pelo CEE-RJ, Parecer 049/2021"></li>
+        
+        <li><img src="img/selo-20mil.svg" alt="Mais de 20 mil profissionais certificados"></li>
+        
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="servicos-02" class="section alt">
+  <div class="container">
+    <div class="cabeca">
+      <div>
+        <p class="etiqueta">Como funciona</p>
+        <h2>Do seu trabalho ao diploma técnico em 3 etapas</h2>
+      </div>
+      <p>Você não precisa de diploma técnico anterior: basta comprovar experiência na área, ter ensino médio completo e 18 anos ou mais.</p>
+    </div>
+    <article class="destaque escuro">
+      <div>
+        <h3>Quem pode se certificar</h3>
+        <p>Profissionais com pelo menos 12 meses de experiência comprovada na área em que querem o diploma. Para enfermagem, são 24 meses.</p>
+      </div>
+      <ul class="tags">
+        
+        <li class="tag">12+ meses</li>
+        
+        <li class="tag">Ensino médio</li>
+        
+        <li class="tag">18 anos ou mais</li>
+        
+        <li class="tag">Prova online</li>
+        
+      </ul>
+    </article>
+    <div class="cards">
+      
+      <div class="linha">
+        <article class="card">
+          <h3>1. Envie documentos</h3>
+          <p>Mostre sua experiência com carteira de trabalho, MEI ativo ou CNPJ, declaração da empresa ou contrato de prestação de serviço.</p>
+          <ul class="tags"><li class="tag">Carteira</li><li class="tag">MEI ou CNPJ</li><li class="tag">Declaração</li></ul>
+        </article>
+        <article class="card">
+          <h3>2. Faça a prova online</h3>
+          <p>Uma única prova pela internet, no seu tempo, sobre a sua área. Não passou? Refaça quantas vezes precisar, sem pagar nada a mais.</p>
+          <ul class="tags"><li class="tag">100% online</li><li class="tag">No seu tempo</li><li class="tag">Refazer grátis</li></ul>
+        </article>
+        <article class="card">
+          <h3>3. Receba o diploma</h3>
+          <p>Com a prova aprovada e os documentos conferidos, nossa equipe emite seu diploma técnico, com registro válido em todo o Brasil.</p>
+          <ul class="tags"><li class="tag">Até 30 dias</li><li class="tag">Válido no país</li><li class="tag">SISTEC</li></ul>
+        </article>
+      </div>
+      
+      <div class="linha">
+        <article class="card">
+          <h3>Áreas: indústria</h3>
+          <p>Automação Industrial, Eletromecânica, Mecânica, Mecatrônica, Metalurgia, Química e Refrigeração.</p>
+          <ul class="tags"><li class="tag">Mecânica</li><li class="tag">Química</li><li class="tag">Automação</li></ul>
+        </article>
+        <article class="card">
+          <h3>Áreas: construção</h3>
+          <p>Edificações, Agrimensura, Eletrotécnica, Eletrônica e Telecomunicações.</p>
+          <ul class="tags"><li class="tag">Edificações</li><li class="tag">Eletrotécnica</li><li class="tag">Eletrônica</li></ul>
+        </article>
+        <article class="card">
+          <h3>Áreas: gestão e saúde</h3>
+          <p>Administração, Enfermagem, Informática, Logística, Meio Ambiente, Secretaria Escolar, Segurança do Trabalho e Transações Imobiliárias.</p>
+          <ul class="tags"><li class="tag">Enfermagem</li><li class="tag">Segurança</li><li class="tag">Logística</li></ul>
+        </article>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section id="faq-01" class="section">
+  <div class="container grade">
+    <div class="cabeca">
+      <p class="etiqueta">Dúvidas</p>
+      <h2>Perguntas frequentes</h2>
+      <p>Confira também a instituição no SISTEC (MEC).</p>
+      <p>Emissor: Centro de Qualificação Técnica</p>
+    </div>
+    <ul class="lista">
+      
+      <li>
+        <details>
+          <summary><span class="numero">01</span><span class="pergunta">Quem emite o meu diploma técnico?</span></summary>
+          <p class="resposta">O Centro de Qualificação Técnica (CQT), CNPJ 22.865.594/0001-36, escola autorizada pelo Conselho Estadual de Educação do RJ (Parecer 049/2021). O próprio CQT avalia e emite o diploma e o histórico, sem intermediários.</p>
+        </details>
+      </li>
+      
+      <li>
+        <details>
+          <summary><span class="numero">02</span><span class="pergunta">Como consultar a instituição no SISTEC?</span></summary>
+          <p class="resposta">1. Entre no site oficial de consulta pública do SISTEC, sistema do MEC (botão no topo da página). 2. Procure a instituição pelo nome ou pelo CNPJ. 3. Confira os dados da instituição e do curso técnico que você quer fazer. A consulta é pública.</p>
+        </details>
+      </li>
+      
+      <li>
+        <details>
+          <summary><span class="numero">03</span><span class="pergunta">Quais documentos comprovam a experiência?</span></summary>
+          <p class="resposta">Carteira de trabalho, MEI ativo ou CNPJ, declaração da empresa onde trabalha ou contrato de prestação de serviço. Também é preciso ter ensino médio completo e 18 anos ou mais.</p>
+        </details>
+      </li>
+      
+      <li>
+        <details>
+          <summary><span class="numero">04</span><span class="pergunta">Preciso ter um diploma técnico anterior?</span></summary>
+          <p class="resposta">Não. Basta comprovar pelo menos 12 meses de experiência na área em que deseja se certificar (24 meses para enfermagem).</p>
+        </details>
+      </li>
+      
+      <li>
+        <details>
+          <summary><span class="numero">05</span><span class="pergunta">Quanto tempo leva o processo todo?</span></summary>
+          <p class="resposta">O diploma é emitido em até 30 dias, depois que você é aprovado na prova e seus documentos são conferidos.</p>
+        </details>
+      </li>
+      
+      <li>
+        <details>
+          <summary><span class="numero">06</span><span class="pergunta">E se eu não passar na prova?</span></summary>
+          <p class="resposta">Você pode refazer a prova sem pagar nada a mais, quantas vezes precisar.</p>
+        </details>
+      </li>
+      
+      <li>
+        <details>
+          <summary><span class="numero">07</span><span class="pergunta">Quanto custa a certificação?</span></summary>
+          <p class="resposta">De R$1.500,00 por 6x de R$216,00 por mês ou R$1.100 à vista no PIX. Consulte as condições atualizadas com a equipe.</p>
+        </details>
+      </li>
+      
+      <li>
+        <details>
+          <summary><span class="numero">08</span><span class="pergunta">O diploma é reconhecido?</span></summary>
+          <p class="resposta">Sim. O diploma é reconhecido pelo MEC, registrado no SISTEC e tem validade em todo o Brasil.</p>
+        </details>
+      </li>
+      
+    </ul>
+  </div>
+</section>
+
+<section id="contato-02" class="escuro">
+  <div class="container">
+    <div class="chamada">
+      <div>
+        <p class="etiqueta">Últimas vagas dez/2026</p>
+        <h2>Quero meu diploma técnico</h2>
+        <p>Deixe seu nome e WhatsApp: a equipe do CQT confere seu caso e as condições atualizadas.</p>
+      </div>
+      <form action="mailto:contato.cursoscqt@gmail.com" method="post">
+        <label class="campo">Seu nome<input name="nome"></label>
+        <label class="campo">Seu WhatsApp<input name="whatsapp"></label>
+        <button class="btn" type="submit">Verificar meu caso</button>
+      </form>
+    </div>
+    <footer class="rodape">
+      <div><img src="img/logo-claro.svg" alt="CQT - Centro de Qualificação Técnica"></div>
+      <div>
+        <h3>Navegação</h3>
+        <ul>
+          
+          <li><a href="#hero-02">Início</a></li>
+          
+          <li><a href="#servicos-02">Como funciona</a></li>
+          
+          <li><a href="#faq-01">Dúvidas</a></li>
+          
+          <li><a href="#contato-02">Contato</a></li>
+          
+        </ul>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          
+          <li><a href="mailto:contato.cursoscqt@gmail.com">contato.cursoscqt@gmail.com</a></li>
+          
+          <li><a href="https://competencia.cursoscqt.com.br/contato">Fale com a equipe</a></li>
+          
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Benjamin+Constant+260+Nova+Friburgo+RJ">R. Benjamin Constant, 260, Nova Friburgo/RJ</a></li>
+          
+        </ul>
+      </div>
+    </footer>
+    <p class="copy">© 2026 CQT · CNPJ 22.865.594/0001-36</p>
+  </div>
+</section>
+</body>
+</html>
