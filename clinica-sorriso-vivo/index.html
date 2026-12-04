@@ -178,6 +178,22 @@ p { text-wrap: pretty; }
     #contato-02 form { padding: var(--sp-6); }
     #contato-02 .rodape { margin-top: var(--sp-16); }
   }
+/* Animação de entrada/saída por rolagem. Só é incluída quando conteudo.json tem "animacao".
+   Sem JavaScript (ou com movimento reduzido) nada fica escondido. */
+:root { --anim-duracao: 1.5s; --anim-curva: cubic-bezier(.33, 1, .68, 1); --anim-distancia: 24px; }
+html.anim [data-anim] {
+  opacity: 0;
+  transform: translateY(var(--anim-distancia));
+  transition: opacity var(--anim-duracao) var(--anim-curva), transform var(--anim-duracao) var(--anim-curva);
+  transition-delay: var(--anim-atraso, 0s);
+}
+html.anim img[data-anim] { transform: translateY(var(--anim-distancia)) scale(.97); }
+html.anim [data-anim].visivel { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html.anim [data-anim] { opacity: 1; transform: none; transition: none; }
+}
+
+:root { --anim-duracao: 1.5s; }
   </style>
 </head>
 <body>
@@ -421,5 +437,38 @@ p { text-wrap: pretty; }
     <p class="copy">© 2026 Clínica Sorriso Vivo. Todos os direitos reservados.</p>
   </div>
 </section>
+<script>
+/* Animação de entrada/saída por rolagem (incluída pelo montar.py quando "animacao" está ligado).
+   Marca blocos de conteúdo (títulos, textos, botões, imagens, cards) e os revela ao entrar na tela.
+   Com SAIDA = true, eles somem de novo ao sair da tela. Cabeçalhos fixos nunca são animados. */
+(function () {
+  var SAIDA = true;
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var ALVOS = "h1, h2, h3, p, .btn, img, li, article, figure, form, blockquote";
+  var blocos = [];
+  document.querySelectorAll("body > :not(header) " + ALVOS.split(", ").join(", body > :not(header) ")).forEach(function (el) {
+    if (el.parentElement.closest("[data-anim]")) return;
+    el.setAttribute("data-anim", "");
+    blocos.push(el);
+  });
+  // atraso em cascata entre irmãos (no máximo 5 passos)
+  blocos.forEach(function (el) {
+    var irmaos = Array.prototype.filter.call(el.parentElement.children, function (x) { return x.hasAttribute("data-anim"); });
+    var i = Math.min(irmaos.indexOf(el), 5);
+    if (i > 0) el.style.setProperty("--anim-atraso", (i * 0.09).toFixed(2) + "s");
+  });
+  document.documentElement.classList.add("anim");
+  var obs = new IntersectionObserver(function (itens) {
+    itens.forEach(function (it) {
+      if (it.isIntersecting) { it.target.classList.add("visivel"); if (!SAIDA) obs.unobserve(it.target); }
+      else if (SAIDA) it.target.classList.remove("visivel");
+    });
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+  void document.body.offsetHeight; // aplica o estado escondido antes de revelar (entrada suave também no topo)
+  requestAnimationFrame(function () { requestAnimationFrame(function () {
+    blocos.forEach(function (el) { obs.observe(el); });
+  }); });
+})();
+</script>
 </body>
 </html>
